@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-920-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic920",
+  "ontologySha256": "83d5d5772ed5f00beed6055c38415117f6fdb689b3b18f7dc14ad1012b74dea9",
+  "ontologyMetadataSha256": "867d5476c81f56e29ab5bf8f930dbf774a660a1e608d5dec17eeec122d3f1adb",
+  "sdkTreeSha256": "724e12c7fa5f1b7fee7ae7d4e37ffbab35d2dff87f463c6d7de82db3c8836db1",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "909894c768d5cb5ca796550d475fdc231dc24e1e4dce497adc53ea472b6dd7aa"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "6d869e38d73e9e813d6edef7592d0ec581a0cb64c87a8513644b27f89a50db97"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "03488912a2d71763278f6a5330e917c50bc95ea02439e5213e088e7a446bcf16"
+    },
+    {
+      "path": "sdk/ontology/actions/coordinateResponsibleGamblingReferral.ts",
+      "sha256": "069fb8fe3ffd12c282d405c47bfa9748372dd33642419573a8a0fdaa1fad124f"
+    },
+    {
+      "path": "sdk/ontology/actions/coordinateSupplyRequest.ts",
+      "sha256": "61b6f475d40c861f26492d8c479707ab0cafd5b7c9ca4236967fb37d540c2679"
+    },
+    {
+      "path": "sdk/ontology/actions/recordGovernanceAudit.ts",
+      "sha256": "d9b058212d9e7e929ed6fa1b579d3ca81ba365f32ec0b9d5236b5cc5c18259b9"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleFacilityMaintenance.ts",
+      "sha256": "dc5cbbd139ce68d7a3e3a3d8271852a334a6fe1563d10d0835226fec034895e5"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleStaffShiftProposal.ts",
+      "sha256": "1af0245aad05a2f33ebfaa3cfe706cf6d8019d7db6b3fa0d732fc8f9acd60086"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "285dd4dab561bb9d9dc1555a8bb77157f90bbea5d600862cae3a68bf46d57fd4"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "33c539d05fc9cc84ff789af9f7a7d25afa23bed3ad63faa3127613d17125e6f8"
+    },
+    {
+      "path": "sdk/ontology/objects/FacilityZone.ts",
+      "sha256": "794722776bc8e4713ed5f1a3d3e975e7cfbd72f439987c1c8b80d01e0f6280f4"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernanceAuditEntry.ts",
+      "sha256": "3097f37bd07a927ef2d3109902ae8db99bf2d62dde484974727303589d074e3e"
+    },
+    {
+      "path": "sdk/ontology/objects/MaintenanceTask.ts",
+      "sha256": "03607b39673facc816780e893c77d4c595ebefb1571350a1fcaf5167c3a91d8d"
+    },
+    {
+      "path": "sdk/ontology/objects/ReferralLogisticsRecord.ts",
+      "sha256": "bd3916f8acd3914385c898a8bc5af02222ee1f7518265064e1dc14a7dcd32e46"
+    },
+    {
+      "path": "sdk/ontology/objects/StaffShiftProposal.ts",
+      "sha256": "9ec5450e46ab5bc93ccd7b43f71b8c7d6a66c394632b1335d9957877398f1e4b"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyRequest.ts",
+      "sha256": "fd668a4a00f837fbcb64fa3b42dc74095654c3521cbe6ef231736f8d9b449002"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
