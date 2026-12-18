@@ -1,6 +1,6 @@
-export { FacilityZone } from './objects/FacilityZone.js';
-export { GovernanceAuditEntry } from './objects/GovernanceAuditEntry.js';
-export { MaintenanceTask } from './objects/MaintenanceTask.js';
-export { ReferralLogisticsRecord } from './objects/ReferralLogisticsRecord.js';
-export { StaffShiftProposal } from './objects/StaffShiftProposal.js';
-export { SupplyRequest } from './objects/SupplyRequest.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isic920ConceptNode } from './objects/Isic920ConceptNode.js';
+export { Isic920CrosswalkEdge } from './objects/Isic920CrosswalkEdge.js';
+export { Isic920Receipt } from './objects/Isic920Receipt.js';
+export { Isic920SchemeEntry } from './objects/Isic920SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';

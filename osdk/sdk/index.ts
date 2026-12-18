@@ -1,22 +1,16 @@
-export {
-  coordinateResponsibleGamblingReferral,
-  coordinateSupplyRequest,
-  recordGovernanceAudit,
-  scheduleFacilityMaintenance,
-  scheduleStaffShiftProposal,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  FacilityZone,
-  GovernanceAuditEntry,
-  MaintenanceTask,
-  ReferralLogisticsRecord,
-  StaffShiftProposal,
-  SupplyRequest,
+  RepositoryAnchor,
+  Isic920ConceptNode,
+  Isic920CrosswalkEdge,
+  Isic920Receipt,
+  Isic920SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
